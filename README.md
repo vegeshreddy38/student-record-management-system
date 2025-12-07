@@ -1,6 +1,5 @@
 Student Management System
 =========================
-Live Demo: https://sprightly-pothos-08c6dd.netlify.app/
 
 Overview
 --------
